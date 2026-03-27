@@ -20,3 +20,9 @@ This project analyzes Netflix movies and TV shows dataset.
 - Movies dominate Netflix content.
 - United States produces the most titles.
 - Content increased rapidly after 2016.
+## 📊 Dashboard Preview
+
+![Content Per Year](images/content_per_year.png)
+
+![Top Countries](images/top_countries.png)
+✅ Next steps
